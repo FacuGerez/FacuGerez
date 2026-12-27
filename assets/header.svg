@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="240" viewBox="0 0 840 240" role="img" aria-label="Facundo Gerez, Full Stack Developer. TypeScript, Java, Spring Boot" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif">
+<style>
+.a{animation:m 14s ease-in-out infinite alternate}.b{animation:m 18s ease-in-out infinite alternate-reverse}
+@keyframes m{from{transform:translate(-50px,-15px)}to{transform:translate(70px,25px)}}
+@media (prefers-reduced-motion:reduce){.a,.b{animation:none}}
+</style>
+<defs>
+<clipPath id="c"><rect width="840" height="240" rx="16"/></clipPath>
+<filter id="f" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="45"/></filter>
+<linearGradient id="h" x1="0" x2="1"><stop stop-color="#2a1ae0"/><stop offset="1" stop-color="#12b4f0"/></linearGradient>
+</defs>
+<g clip-path="url(#c)">
+<rect width="840" height="240" fill="#0c0014"/>
+<g filter="url(#f)"><ellipse class="a" cx="430" cy="170" rx="240" ry="80" fill="#2a0a9c"/><ellipse class="b" cx="690" cy="110" rx="170" ry="80" fill="#6a11b8"/></g>
+<path d="M52 72 78 50l26 22M58 70v28q0 6 6 6h28q6 0 6-6V54h-8v5" fill="none" stroke="url(#h)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="48" y="156" fill="#fff" font-size="50" font-weight="800">Facundo Gerez</text>
+<text x="50" y="190" fill="#e4d8f7" font-size="21">Full Stack Developer · Buenos Aires, Argentina</text>
+<text x="50" y="217" fill="#c4a7ff" font-size="17" font-weight="600">TypeScript · Java · Spring Boot</text>
+</g>
+</svg>
