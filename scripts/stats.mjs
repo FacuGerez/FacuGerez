@@ -39,6 +39,7 @@ for (const year of user.contributionsCollection.contributionYears) {
 }
 const today = new Date().toISOString().slice(0, 10);
 const counts = [...days].filter(([date]) => date <= today).sort(([a], [b]) => a.localeCompare(b)).map(([, count]) => count);
+const allTime = counts.reduce((sum, count) => sum + count, 0);
 let longest = 0;
 let run = 0;
 for (const count of counts) {
@@ -70,7 +71,10 @@ ${body}
 const calendar = user.contributionsCollection.contributionCalendar;
 const figures = [
 	[calendar.totalContributions, 'Contributions, last year', 'Contribuciones, último año'],
-	[current, 'Current streak (days)', 'Racha actual (días)'],
+	// Sin racha activa se muestra el total histórico
+	current > 0
+		? [current, 'Current streak (days)', 'Racha actual (días)']
+		: [allTime, 'Contributions, all time', 'Contribuciones, total'],
 	[longest, 'Longest streak (days)', 'Racha más larga (días)'],
 ];
 const max = Math.max(1, ...calendar.weeks.flatMap((week) => week.contributionDays.map((day) => day.contributionCount)));
