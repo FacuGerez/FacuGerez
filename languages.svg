@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="146" viewBox="0 0 840 146" role="img" aria-label="Languages: C++, Java, C, Python, Astro, Shell" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0c0014"/><stop offset=".6" stop-color="#1d0647"/><stop offset="1" stop-color="#3d007a"/></linearGradient></defs>
+<rect x=".5" y=".5" width="839" height="145" rx="16" fill="url(#bg)" stroke="#7c5cc4"/>
+<text x="32" y="38" fill="#fff" font-size="16" font-weight="700">Languages in my public repos · Lenguajes en mis repos públicos</text>
+<clipPath id="bar"><rect x="32" y="58" width="776" height="14" rx="7"/></clipPath><g clip-path="url(#bar)"><rect x="32" y="58" width="334.0402147022442" height="14" fill="#f34b7d"/><rect x="366.0402147022442" y="58" width="207.05917564940802" height="14" fill="#b07219"/><rect x="573.0993903516522" y="58" width="138.10629969959356" height="14" fill="#555555"/><rect x="711.2056900512458" y="58" width="37.852111680508926" height="14" fill="#3572A5"/><rect x="749.0578017317548" y="58" width="29.830628202862695" height="14" fill="#ff5a03"/><rect x="778.8884299346175" y="58" width="29.111570065382576" height="14" fill="#89e051"/></g>
+<circle cx="38" cy="102" r="6" fill="#f34b7d"/>
+<text x="50" y="107" fill="#fff" font-size="14">C++</text>
+<text x="50" y="126" fill="#bba8d8" font-size="13">43.0%</text>
+<circle cx="168" cy="102" r="6" fill="#b07219"/>
+<text x="180" y="107" fill="#fff" font-size="14">Java</text>
+<text x="180" y="126" fill="#bba8d8" font-size="13">26.7%</text>
+<circle cx="298" cy="102" r="6" fill="#555555"/>
+<text x="310" y="107" fill="#fff" font-size="14">C</text>
+<text x="310" y="126" fill="#bba8d8" font-size="13">17.8%</text>
+<circle cx="428" cy="102" r="6" fill="#3572A5"/>
+<text x="440" y="107" fill="#fff" font-size="14">Python</text>
+<text x="440" y="126" fill="#bba8d8" font-size="13">4.9%</text>
+<circle cx="558" cy="102" r="6" fill="#ff5a03"/>
+<text x="570" y="107" fill="#fff" font-size="14">Astro</text>
+<text x="570" y="126" fill="#bba8d8" font-size="13">3.8%</text>
+<circle cx="688" cy="102" r="6" fill="#89e051"/>
+<text x="700" y="107" fill="#fff" font-size="14">Shell</text>
+<text x="700" y="126" fill="#bba8d8" font-size="13">3.8%</text>
+</svg>
